@@ -25,4 +25,4 @@ fi
 exit 0
 endef
 
-$(eval $(call BuildPackage,luci-app-onliner))
+# call BuildPackage - OpenWrt buildroot signature
